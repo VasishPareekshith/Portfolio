@@ -12,10 +12,8 @@ const recognitions = [
     duration: '2022 - Present',
     description: 'Active member of the Fine Arts Club, contributing to cultural events and promoting artistic expression within the campus community.',
     achievements: [
-      'Organized multiple cultural events and exhibitions',
-      'Mentored junior students in various art forms',
-      'Contributed to campus decoration for major events',
-      'Collaborated with other clubs for inter-college competitions'
+      'Promoted artistic expression within the campus community',
+      'Contributed to campus decoration for major events'
     ],
     icon: Heart,
     color: 'from-pink-500 to-rose-500',
@@ -25,12 +23,12 @@ const recognitions = [
     id: 'vibrance-volunteer',
     title: 'Vibrance Volunteer',
     organization: 'VIT Cultural Fest',
-    type: 'Event Management',
+    type: 'External Participant Registration',
     duration: '2023 - 2024',
     description: 'Volunteered for Vibrance, the annual cultural fest of VIT, managing various events and ensuring smooth execution of activities.',
     achievements: [
-      'Managed registration and coordination for multiple events',
-      'Assisted in stage setup and technical requirements',
+      'Managed registration for external participants',
+      'Assisted in technical requirements',
       'Coordinated with external performers and guests',
       'Ensured smooth execution of cultural competitions'
     ],
