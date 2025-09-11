@@ -38,11 +38,11 @@ const educationData = [
     id: '10th',
     degree: 'Secondary Education',
     field: 'General Studies',
-    institution: 'Kendriya Vidyalaya',
-    location: 'Bangalore, Karnataka',
-    duration: '2017 - 2019',
+    institution: 'Srimathi Sundaravalli Memorial School',
+    location: 'Chennai, Tamil Nadu',
+    duration: '2018 - 2020',
     status: 'Completed',
-    grade: 'Percentage: 88%',
+    grade: 'Percentage: 88.2%',
     description: 'Completed 10th standard with excellent performance across all subjects, developing strong analytical and problem-solving skills.',
     achievements: [
       'Secured 88% in board examinations',
@@ -158,39 +158,7 @@ export default function EducationSection() {
           </div>
         </div>
 
-        {/* Additional Info */}
-        <motion.div
-          initial={{ opacity: 0, y: 30 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          transition={{ delay: 0.6, duration: 0.8 }}
-          viewport={{ once: true }}
-          className="mt-16 text-center"
-        >
-          <div className="glass rounded-3xl p-8 max-w-4xl mx-auto">
-            <h3 className="text-2xl font-bold text-gray-800 dark:text-gray-200 mb-4">
-              Continuous Learning
-            </h3>
-            <p className="text-gray-600 dark:text-gray-300 leading-relaxed mb-6">
-              Beyond formal education, I'm committed to continuous learning through online courses, 
-              certifications, and hands-on projects. I believe in staying updated with the latest 
-              technologies and best practices in software development.
-            </p>
-            <div className="grid md:grid-cols-3 gap-6">
-              <div className="text-center">
-                <div className="text-3xl font-bold gradient-text mb-2">50+</div>
-                <div className="text-sm text-gray-600 dark:text-gray-300">Online Courses</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold gradient-text mb-2">10+</div>
-                <div className="text-sm text-gray-600 dark:text-gray-300">Certifications</div>
-              </div>
-              <div className="text-center">
-                <div className="text-3xl font-bold gradient-text mb-2">100+</div>
-                <div className="text-sm text-gray-600 dark:text-gray-300">Hours of Learning</div>
-              </div>
-            </div>
-          </div>
-        </motion.div>
+        
       </div>
     </section>
   );
